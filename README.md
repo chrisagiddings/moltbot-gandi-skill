@@ -6,6 +6,10 @@ metadata: {"openclaw":{"disable-model-invocation":true,"capabilities":["dns-modi
 
 # Gandi Domain Registrar Skill
 
+> **The Gandi skill is retired.** It won't get new features, bug fixes or security updates, and anything described below as planned won't be built. The code stays here under the MIT license.
+>
+> If you stop using it, delete the access token files (such as `api_token`) and `contact.json` from `~/.config/gandi/`, then revoke the tokens in Gandi. Other Gandi tools may use that folder too, so don't delete all of it.
+
 Comprehensive Gandi domain registrar integration for Moltbot.
 
 **Status:** ✅ Phase 2 Complete - DNS modification & snapshots functional
